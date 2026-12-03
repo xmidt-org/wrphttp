@@ -1,10 +1,13 @@
 # wrphttp
 
+> [!IMPORTANT]
+> **This repository has moved and is archived.** Development continues at
+> [https://github.com/rdkcentral/wrphttp](https://github.com/rdkcentral/wrphttp).
+> Please open issues and pull requests there.
+
 wrphttp provides a library implementing helper utilities for working with WRP
 messages over HTTP.
 
-[![Build Status](https://github.com/xmidt-org/wrphttp/actions/workflows/ci.yml/badge.svg)](https://github.com/xmidt-org/wrphttp/actions/workflows/ci.yml)
-[![codecov](https://codecov.io/gh/xmidt-org/wrphttp/branch/main/graph/badge.svg?token=tWY4sd44iI)](https://codecov.io/gh/xmidt-org/wrphttp)
 [![Apache V2 License](http://img.shields.io/badge/license-Apache%20V2-blue.svg)](https://github.com/xmidt-org/wrphttp/blob/main/LICENSE)
 [![GitHub Release](https://img.shields.io/github/release/xmidt-org/wrphttp.svg)](https://github.com/xmidt-org/wrphttp/releases)
 [![GoDoc](https://pkg.go.dev/badge/github.com/xmidt-org/wrphttp)](https://pkg.go.dev/github.com/xmidt-org/wrphttp)

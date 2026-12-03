@@ -1,3 +1,4 @@
+// Deprecated: use github.com/rdkcentral/wrphttp instead.
 module github.com/xmidt-org/wrphttp
 
 go 1.26.5
